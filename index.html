@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Aesthetic Photo Booth</title>
+<p>Capture your aesthetic moments ✨</p>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Aesthetic Photo Booth</h1>
+<h2 id="countdown"></h2>
+
+<video id="camera" autoplay playsinline></video>
+<div class="controls"></div>
+
+<div class="filters">
+
+<button onclick="applyFilter('normal')">Normal</button>
+<button onclick="applyFilter('vintage')">Vintage</button>
+<button onclick="applyFilter('retro')">Retro</button>
+<button onclick="applyFilter('dreamy')">Dreamy</button>
+<button onclick="applyFilter('pastel')">Pastel</button>
+<button onclick="applyFilter('moody')">Moody</button>
+<button onclick="applyFilter('film')">Film</button>
+<button onclick="applyFilter('pink')">Pink</button>
+<button onclick="autoBooth()">Auto Photobooth</button>
+
+</div>
+
+<button id="capture">Take Photo</button>
+<button onclick="downloadCollage()">Download Photo Strip</button>
+<p>Capture your aesthetic moments 📸</p>
+
+<canvas id="collageCanvas" style="display:none;"></canvas>
+
+
+<div id="preview"></div>
+<script src="script.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+</body>
+
+</html>
